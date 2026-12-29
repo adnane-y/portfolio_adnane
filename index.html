@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Adnane Aarab, étudiant en IA et Big Data à HETIC</title>
-  <meta name="description" content="Portfolio d'Adnane Aarab, étudiant en Master 1 Intelligence Artificielle et Big Data à HETIC : formation, stages, projets en C, C++, C#, SQL, UML et réseaux Cisco.">
+  <meta name="description" content="Portfolio d'Adnane Aarab, en Master 1 Intelligence Artificielle et Big Data à HETIC, à la recherche d'une alternance Data / IA à partir de septembre 2027 : stages, projets Kafka, Spark et RAG, compétences.">
   <meta name="author" content="Adnane Aarab">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2317408b'/%3E%3Cpath d='M0 16h32' stroke='%23ffa3b5' stroke-width='6'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23fff' stroke='%2314213d' stroke-width='3'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -37,7 +37,7 @@
         <div class="intro">
           <h1>Adnane Aarab</h1>
           <div>
-            <p>Je suis en Master 1 Intelligence Artificielle et Big Data à HETIC. J'ai commencé par le développement et les bases de données, et je me spécialise aujourd'hui dans le traitement et l'analyse de données.</p>
+            <p>Je suis en Master 1 Intelligence Artificielle et Big Data à HETIC. Je cherche une alternance en Data / IA à partir de septembre 2027, partout en France.</p>
             <div class="actions">
               <a class="btn light" href="#projets">Voir mes projets</a>
               <a class="btn ghost" href="#contact">Me contacter</a>
@@ -70,9 +70,9 @@
     <section class="wrap split" id="apropos">
       <h2>À propos</h2>
       <div class="about">
-        <p class="lead">Ma base, c'est l'ingénierie des systèmes informatiques : du code en C, C++, Java et C#, des bases de données relationnelles, un peu de réseau.</p>
-        <p>En stage et pendant mes études, j'ai conçu des bases de données et développé les applications qui les utilisent. C'est ce travail sur les données qui m'a amené au Master IA et Big Data de HETIC.</p>
-        <p>J'habite à Saint-Denis (93).</p>
+        <p class="lead">Je construis des pipelines de données en Python et SQL, de la collecte jusqu'au tableau de bord.</p>
+        <p>Mes deux stages portaient sur l'ingestion de données, les flux ETL, l'analyse de textes et l'intégration de modèles de langage. Je me spécialise aujourd'hui dans l'IA et le Big Data à HETIC.</p>
+        <p>Avant cela, j'ai étudié l'ingénierie des systèmes informatiques à l'ISGA, à Fès : programmation, bases de données, UML et réseaux.</p>
       </div>
     </section>
 
@@ -108,25 +108,30 @@
         <div class="jobs">
           <article id="assine">
             <p class="when">Juillet – août 2025, stage</p>
-            <h3>Assistance informatique et gestion numérique</h3>
+            <h3>Data Engineer</h3>
             <p class="where">Association Assine, Casablanca</p>
             <ul>
-              <li>Maintenance du parc : installation des systèmes, mises à jour et configuration des postes.</li>
-              <li>Classement et archivage des fichiers de l'association.</li>
-              <li>Création de documents types pour passer des démarches papier au numérique.</li>
-              <li>Support au quotidien et ateliers Excel, Word et PowerPoint pour les membres.</li>
+              <li>Pipelines d'ingestion en Python pour centraliser des données de plusieurs sources via des API REST.</li>
+              <li>Flux ETL avec Pandas : nettoyage, transformation et structuration.</li>
+              <li>Requêtes SQL pour extraire, agréger et modéliser les données.</li>
+              <li>Automatisation des traitements et de la production de rapports.</li>
+              <li>Contrôles de qualité et suivi des flux pour repérer les anomalies.</li>
+              <li>Git et déploiements automatisés avec GitHub Actions (CI/CD).</li>
+              <li>Tableaux de bord Power BI reliés aux pipelines pour suivre les KPI.</li>
             </ul>
           </article>
-          <article id="isga-stage">
+          <article id="xai">
             <p class="when">Juillet – septembre 2023, stage</p>
-            <h3>Application de gestion de location de voitures</h3>
-            <p class="where">ISGA, Fès</p>
+            <h3>Data Engineer et IA</h3>
+            <p class="where">XAI</p>
             <ul>
-              <li>Développement de l'application en C, reliée à une base SQL.</li>
-              <li>Conception UML : cas d'utilisation, classes et séquences.</li>
-              <li>Modules clients, véhicules, contrats et planning des réservations.</li>
-              <li>Recherche multicritère, filtres et optimisation de la base.</li>
-              <li>Travail en équipe au laboratoire informatique de l'école.</li>
+              <li>Pipelines Python et SQL pour traiter automatiquement de grands volumes de données.</li>
+              <li>Intégration de textes provenant d'API et de fichiers.</li>
+              <li>Pipelines NLP pour analyser, classer et extraire l'information de textes.</li>
+              <li>Intégration de LLM et d'API d'IA pour exploiter des données non structurées.</li>
+              <li>Entraînement et classification automatisés avec Scikit-learn et TensorFlow.</li>
+              <li>Conteneurs Docker et déploiement avec GitHub Actions (CI/CD).</li>
+              <li>Tableaux de bord alimentés par les résultats de l'IA.</li>
             </ul>
           </article>
         </div>
@@ -139,6 +144,7 @@
         <h2>Projets</h2>
         <div class="filters" role="group" aria-label="Filtrer les projets">
           <button type="button" data-filter="all" aria-pressed="true">Tous</button>
+          <button type="button" data-filter="data" aria-pressed="false">Data et IA</button>
           <button type="button" data-filter="software" aria-pressed="false">Développement et SQL</button>
           <button type="button" data-filter="web" aria-pressed="false">Web et interfaces</button>
           <button type="button" data-filter="arch" aria-pressed="false">UML et réseaux</button>
@@ -146,6 +152,31 @@
       </div>
 
       <div class="projects">
+        <!-- Quand les dépôts seront publics, ajouter leur lien à la fin de chaque projet. -->
+        <details data-category="data" open>
+          <summary><span class="name">Détection de fraude bancaire en temps réel</span><span class="tech">Kafka, Spark Streaming, Scikit-learn, PostgreSQL, Streamlit</span><span class="see">Fermer</span></summary>
+          <div class="detail">
+            <p>Des transactions réelles arrivent en continu, un modèle les note, et les alertes s'affichent dans un tableau de bord environ deux secondes plus tard.</p>
+            <ul>
+              <li>122 282 transactions réelles rejouées dans Kafka, à 1 000 par seconde.</li>
+              <li>95 fraudes détectées sur 136, avec 30 fausses alertes.</li>
+              <li>Modèle entraîné uniquement sur les transactions antérieures à celles qu'il juge.</li>
+              <li>Alertes dans PostgreSQL, sans doublon si un lot est rejoué après une panne.</li>
+            </ul>
+          </div>
+        </details>
+        <details data-category="data">
+          <summary><span class="name">Assistant documentaire intelligent (RAG)</span><span class="tech">LangChain, ChromaDB, LLM, Streamlit</span><span class="see">Voir le projet</span></summary>
+          <div class="detail">
+            <p>Un assistant qui répond à des questions sur le RGPD et le règlement européen sur l'IA, à partir des PDF officiels.</p>
+            <ul>
+              <li>Textes découpés article par article, pour citer l'article et la page d'origine.</li>
+              <li>Recherche par le sens : le bon article est dans les 5 premiers résultats pour 38 questions sur 44.</li>
+              <li>Réponses rédigées par un LLM local, avec le bon article cité 12 fois sur 14.</li>
+              <li>Refus de répondre aux 6 questions hors sujet du test.</li>
+            </ul>
+          </div>
+        </details>
         <details data-category="software">
           <summary><span class="name">Gestion de bibliothèque</span><span class="tech">C, SQL</span><span class="see">Voir le projet</span></summary>
           <div class="detail">
@@ -224,13 +255,14 @@
     <section class="wrap split" id="competences">
       <h2>Compétences</h2>
       <dl class="skills">
-        <div><dt>Programmation</dt><dd>C, C++, Java, C# (.NET)</dd></div>
-        <div><dt>Bases de données</dt><dd>SQL, conception relationnelle, indexation et optimisation</dd></div>
-        <div><dt>Web</dt><dd>HTML, CSS, JavaScript</dd></div>
-        <div><dt>Modélisation</dt><dd>UML : cas d'utilisation, classes, séquences</dd></div>
-        <div><dt>Réseaux</dt><dd>Cisco, VLAN, DHCP, routage statique</dd></div>
-        <div><dt>Bureautique</dt><dd>Excel, Word, PowerPoint</dd></div>
-        <div><dt>Langues</dt><dd>Arabe, français, anglais</dd></div>
+        <div><dt>Data Engineering</dt><dd>Pipelines de données, ETL, ingestion, API REST, nettoyage et modélisation de données</dd></div>
+        <div><dt>Programmation</dt><dd>Python (Pandas, NumPy), SQL, Bash, Java, C</dd></div>
+        <div><dt>DevOps et Cloud</dt><dd>Docker, Kubernetes, Git, GitHub Actions (CI/CD), Linux</dd></div>
+        <div><dt>Machine Learning et IA</dt><dd>Scikit-learn, TensorFlow, Deep Learning, CNN, NLP, détection d'anomalies</dd></div>
+        <div><dt>IA générative</dt><dd>LLM, API d'IA, Prompt Engineering</dd></div>
+        <div><dt>Analyse et BI</dt><dd>Power BI, Power Query, DAX, Excel, analyse exploratoire, KPI, visualisation</dd></div>
+        <div><dt>Autres bases</dt><dd>C++, C# (.NET), HTML, CSS, JavaScript, UML, réseaux Cisco</dd></div>
+        <div><dt>Langues</dt><dd>Français (C1), anglais (B2), arabe</dd></div>
       </dl>
     </section>
 
@@ -239,8 +271,8 @@
       <div class="wrap">
         <div>
           <h2>Contact</h2>
-          <p>Un projet, une opportunité ou une question ? Écrivez-moi ou appelez-moi.</p>
-          <p class="direct"><a href="mailto:adnane1aarab@gmail.com">adnane1aarab@gmail.com</a><br><a href="tel:+33753103487">07 53 10 34 87</a></p>
+          <p>Une alternance, un projet ou une question ? Écrivez-moi.</p>
+          <p class="direct"><a href="mailto:adnane1aarab@gmail.com">adnane1aarab@gmail.com</a><br><a href="https://github.com/adnane-y">github.com/adnane-y</a></p>
           <div class="actions">
             <button class="btn ghost" id="copyEmailBtn" type="button">Copier l'email</button>
             <!-- Quand le PDF sera dans assets/, remplacer par :
